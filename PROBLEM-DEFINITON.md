@@ -1,14 +1,15 @@
 # 1. Problem Definition
 ## Need Statement:
-Tinkering lab is in need of an automatic drill bit dispenser, which should be able to dispense and collect drill bits after student authentication. 
+  Tinkering lab is in need of an automatic drill bit dispenser, which should be able to dispense and collect drill bits after student authentication. 
+
 ##1.1 Questions And Answer:
 |Sl.no|Questions|Answers|Objectives/Constraints/Functions|
 |-----|---------|-------|--------------------------------|
-01|What kind of machine would you like to install(automatic or manual)?|The machine should be semi-automatic.|Objective|
-02|Should the machine be fixed or portable?|The machine should be portable and hygienic.|Objective|
-03|What materials should be used for making this machine ?|Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too.|Objective|
-04|How many students come to collect the drill bits?|Many students come to collect the drill bits so we would like process to be quick.|Objective|
-05|Should the machine be user friendly?|Yes and also safe to use.|Objective|
+01|What kind of machine would you like to install(automatic or manual)?|The machine should be semi-automatic|Objective|
+02|Should the machine be fixed or portable?|The machine should be portable and hygienic|Objective|
+03|What materials should be used for making this machine ?|Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too|Objective|
+04|How many students come to collect the drill bits?|Many students come to collect the drill bits so we would like process to be quick|Objective|
+05|Should the machine be user friendly?|Yes and also safe to use|Objective|
 06|What should be the maximum weight of machine?|less than 5 kg|Constraint|
 07|How many number of cabinets and compartments should be used to store drill bits?|3 cabinets and 30 compartments|Constraint|
 08|What should be the size of dispenser machine?|Dimensions:14.6 x 7.4 x 7.8 inches(H x W x D)|Constraint|
