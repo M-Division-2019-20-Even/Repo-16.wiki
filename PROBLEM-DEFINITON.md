@@ -55,7 +55,7 @@
 
 
 ## PROBLEM DEFINITION
-Design a semi-automatic drill bit dispensing and collecting machine, which is able to do accurate and hygienic dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hour continuously.Machine should have 3 cabinets and 30 compartments.Machine should indicate the user after dispensing process is completed and should also collect the drills back. 
+Design a semi-automatic drill bit dispensing and collecting machine, which is able to do accurate and safety dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hour continuously.Machine should have 4 cabinets and 10 compartments.Machine should indicate the user after dispensing process is completed and also notify after collecting the drills back from the user. 
 
 
 
