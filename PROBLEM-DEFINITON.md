@@ -20,7 +20,7 @@
 |13|How much machine can cost?|Try to make it within Rs.4000|Constraint|
 |14|What other features are expected?|*Scanning of user ID *Provision for entering the required data by user *Display screen for displaying the user's input *Labeled storage compartments to provide quick identification and organization *Able to dispense the required size and quantity of drill bits entered by user *Locking facility when not in use *Compartment to hold the dispensed drill bits *Provision for knowing who has not given the drill bits back *Compartment for collecting the drill bits *It should have an indicator to signal process completion|Function|
 
-##Basic Survey And Requirements
+## Basic Survey And Requirements
 |Sl.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |01|Weight of Machine|It should be easy to carry and transportable|
@@ -29,7 +29,7 @@
 |04|No of drills to dispensed|The machine should dispense two drills per minute|
 |05|Materials to be used|Materials used to build, must be non toxic and light weight|
 
-##Identifying Client's Objectives
+## Identifying Client's Objectives
 |Sl.No|Objectives|
 |-----|----------|
 |01|Machine should be Semi-automatic|
@@ -37,7 +37,7 @@
 |03|Machine should be hygienic|
 |04|Machine should be User-friendly|
 
-##Identifying constraints
+## Identifying constraints
 |Sl.No|Constraints|
 |-----|-----------|
 |01|Machine should be less weighted|
@@ -49,12 +49,12 @@
 |07|It must be made up of non-toxic material|
 |08|Cost of the machine should be within Rs-4000|
 
-##Establish Functions
+## Establish Functions
 |Sl.No|Functions|
 |-----|---------|
 
 
-##PROBLEM DEFINITION
+## PROBLEM DEFINITION
 Design a semi-automatic drill bit dispensing and collecting machine, which is able to do accurate and hygienic dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hour continuously.Machine should have 3 cabinets and 30 compartments.Machine should indicate the user after dispensing process is completed and should also collect the drills back. 
 
 
