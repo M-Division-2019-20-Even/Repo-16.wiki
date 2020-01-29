@@ -12,3 +12,6 @@
 |9|Locking facility after completion of the process| 
 
 # Function Tree
+# Functional Clustering
+## Sub Systems Identified 
+# Establishing Means-Morphological Chart
