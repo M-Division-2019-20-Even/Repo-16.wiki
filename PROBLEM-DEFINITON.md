@@ -68,8 +68,7 @@ Design a automatic drill bit dispenser and collecting machine, which is able to 
 ## FUNCTION TREE
 
 
-![function tree](Screenshot.(84).png)
-
+![function tree](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(87).png?raw=true)
 
 
 
