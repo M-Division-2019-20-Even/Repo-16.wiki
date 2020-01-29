@@ -17,7 +17,7 @@
 |10|What sizes of drill bits are stored?|Drill bits of sizes 2mm 3mm 4mm 5mm 6mm|Constraint|
 |11|How many drills should be dispensed per minute?|At least two per minute|Constraint|
 |12|Which kind of drill bits are frequently used?|Drill bits of 3mm 4mm 5mm 6mm |Constraint|
-|13|How much machine can cost?|Try to make it within 4K|Constraint|
+|13|How much machine can cost?|Try to make it within Rs4000|Constraint|
 |14|What other features are expected?|*Scanning of user ID *Provision for entering the required data by user *Display screen for displaying the user's input *Labeled storage compartments to provide quick identification and organization *Able to dispense the required size and quantity of drill bits entered by user *Locking facility when not in use *Storage space  to hold the dispensed drill bits *Provision for knowing who has not given the drill bits back *Compartment for collecting the drill bits *It should have an indicator to signal process completion|Function|
 
 ## Basic Survey And Requirements
@@ -54,7 +54,7 @@
 |-----|---------|
 |1|Identification of user ID|
 |2|Storage facility for drill bits of same and different sizes|
-|3|Taking  the size of the drill bit as a input from the user|
+|3|Provision for entering  the size of the drill bit as a input from the user|
 |4|Dispensing the selected size of drill bits|
 |5|Drill bits to be dispensed per minute|
 |6|Storage for dispensed drill bits|
@@ -63,7 +63,7 @@
 |9|Locking facility after completion of the process| 
 
 ## PROBLEM DEFINITION
-Design a automatic drill bit dispenser and collecting machine, which is able to do accurate and safety dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hour continuously.Machine should have 4 cabinets and 10 compartments.Machine should indicate the user after dispensing process is completed and also notify after collecting the drills back from the user. 
+Design a automatic drill bit dispenser and collecting machine, which is able to do accurate and safety dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs.4000 and it should work for 3 hour continuously.Machine should have 4 cabinets and 10 compartments.Machine should indicate the user after dispensing process is completed and also notify after collecting the drills back from the user. 
 
 ## FUNCTION TREE
 
