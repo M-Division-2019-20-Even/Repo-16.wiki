@@ -33,9 +33,9 @@
 |Sl.No|Objectives|
 |-----|----------|
 |01|Machine should be automatic|
-|02|Machine should be portable|
+|02|Machine should be portable equipment|
 |03|Machine should be safety|
-|04|Machine should be User-friendly|
+|04|Machine should be haulable and User-friendly|
 
 ## Identifying constraints
 |Sl.No|Constraints|
@@ -52,23 +52,17 @@
 ## Establish Functions
 |Sl.No|Functions|
 |-----|---------|
-|1|Identification of user ID|
-|2|Storage facility for drill bits of same and different sizes|
-|3|Provision for entering  the size of the drill bit as a input from the user|
-|4|Dispensing the selected size of drill bits|
-|5|Drill bits to be dispensed per minute|
-|6|Storage for dispensed drill bits|
-|7|Collecting the drill bits from user|
-|8|Notifying after collecting the drill bits|
-|9|Locking facility after completion of the process| 
+|1|Storage for drill bits|
+|2|Identification of user ID|
+|3|Dispensing the selected size of drill bits|
+|4|Storage for dispensed drill bits|
+|5|Collecting the drill bits from user|
+|6|Indicate the process has been completed to the user| 
 
 ## PROBLEM DEFINITION
-Design a automatic drill bit dispenser and collecting machine, which is able to do accurate and safety dispensing process, it should be portable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs.4000 and it should work for 3 hour continuously.Machine should have 4 cabinets and 10 compartments.Machine should indicate the user after dispensing process is completed and also notify after collecting the drills back from the user. 
-
-## FUNCTION TREE
+Design a automatic drill bit dispenser and collecting machine, which is able to do accurate and safety dispensing process, it should be portable, haulable and user-friendly.Materials used to build this machine must be non toxic and damage resistance.If possible trendy looking too. Machine must not exceed the volume of 5 cubic feet, should be able to dispense at least two drills per minute, budget to build should not exceed Rs.4000 and it should work for 3 hour continuously.Machine should have 4 cabinets and 10 compartments.Machine should indicate the user after dispensing process is completed and also notify after collecting the drills back from the user. 
 
 
-![function tree](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(87).png?raw=true)
 
 
 
