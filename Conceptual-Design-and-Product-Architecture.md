@@ -12,8 +12,10 @@
 |9|Locking facility after completion of the process| 
 
 # Function Tree
-
 # Functional Clustering
-![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(92).png)
 ## Sub Systems Identified 
+1. Authentication and dispensing unit
+1. Storage unit
+1. Collection unit
+1. Casing 
 # Establishing Means-Morphological Chart
