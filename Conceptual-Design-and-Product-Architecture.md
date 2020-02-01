@@ -14,6 +14,7 @@
 # Function Tree
 ![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(90).png)
 # Functional Clustering
+![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(92).png)
 ## Sub Systems Identified 
 1. Authentication and dispensing unit
 1. Storage unit
