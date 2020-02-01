@@ -1,6 +1,6 @@
 # Drill bit dispenser
 ## Some related dispensing machines 
-# 1.Glue dispenser 
+# 1._Glue dispenser_
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQkUkJ8qGSEb_2IUjqADUu6C6BJoSYZYReA3Tut14lUfzJg9bBx)   ![](https://tiimg.tistatic.com/fp/1/005/561/desktop-3-axis-automatic-glue-dispensing-uv-ab-epoxy-dispensing-machine-042.jpg)
 ### Parts with specifications
@@ -12,7 +12,7 @@ Robotic dispenser operates on a robotic mechanism that controls the application 
 ### References:
 https://www.youtube.com/watch?v=D91FJUf5cB8
 
-# 2 .Coin o matic token dispenser
+# 2 ._Coin o matic token dispenser_
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSganimEHuM1C3RrxcMqvuskk8-XsDycE0GCPaacHLCtwgl0J3X)   ![](https://img.youtube.com/vi/adCBbO8Gc-E/mqdefault.jpg)
 
 ### Parts with specifications
@@ -25,7 +25,7 @@ The motor to drive the middle plate is a 220V AC, drilled some holes in the bott
 ### References:
 https://youtu.be/adCBbO8Gc-E
 
- # 3.Automated Teller Machine (ATM)
+ # 3._Automated Teller Machine (ATM)_
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQPkrgcy-r-t4RInozUfJylJW6QCDkkLXeub2keCJzAoM3DVQ1K)
 
 ### Parts with specifications
