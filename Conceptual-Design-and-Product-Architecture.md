@@ -24,6 +24,12 @@
 
 ## Priortized objectives
 
+1. Automatic
+1. User friendly
+1. Portability
+1. Use of standard parts
+1. Cost
+
 ## Weightage to objectives
 |Sl.no|	Objective|Weightages|
 |-----|----------|----------|
