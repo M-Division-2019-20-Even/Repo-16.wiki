@@ -22,6 +22,7 @@
 # Morphological Chart
 
 
+## Priortized objectives
 
 ## Weightage to objectives
 |Sl.no|	Objective|Weightages|
