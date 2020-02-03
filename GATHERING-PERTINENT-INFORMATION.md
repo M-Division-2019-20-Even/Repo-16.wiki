@@ -11,6 +11,7 @@ Series Volume Metering Valves :- Snuf-Bak Series Dispenses beads 3 mm or greater
 Series No-Drip Fluid Control Valves :- Stainless steel valve fluid body and hardened seat for high viscosity, high volume applications.
 
 Coaxial Cartridge :- “doughnut” tube for consistent 10:1 ratio two-component dispensing. 
+
 Dispensing Valve :- For mixing and dispensing two-component adhesive and sealant materials in extrude, stream and swirl patterns. 
 
 Pistons :- AF (Air Free) Pistons, Multi-Seal with Integral Center Bleed Plug Pistons.Brushless motor and CNC motors are used in glue dispenser.
