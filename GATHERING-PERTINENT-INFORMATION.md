@@ -51,15 +51,15 @@ https://youtu.be/adCBbO8Gc-E
 https://youtu.be/OXXKE4sN-4Y
 
 #4._Water Dispenser_
-![]https://www.google.com/urlsa=i&source=images&cd=&ved=2ahUKEwiO6u_s8bXnAhULyzgGHchBDIYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5F8OYaEcO2Y&psig=AOvVaw1KxsKiSK0CCNt8vEh8zDKd&ust=1580836712663402
+ ![]https://www.google.com/urlsa=i&source=images&cd=&ved=2ahUKEwiO6u_s8bXnAhULyzgGHchBDIYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5F8OYaEcO2Y&psig=AOvVaw1KxsKiSK0CCNt8vEh8zDKd&ust=1580836712663402
 ### Parts with specifications:
-####3 temperature taps:-
+3 temperature taps:-
 this water dispenser has three temperature taps which can provide us with hot water,plain water and cold water at the same time.These taps can be controlled by switches.
-####14 liter refrigerator:-
+14 liter refrigerator:-
 This water dispenser by blue star has a small 14 liter refrigerator at the bottom.You can easily put your bottles and tiffin boxes inside the fridges.It has plates to part the compartment
-####ABC plastic:-
+ABC plastic:-
 ABC(Acrylionytril Butadiene styrene) is a thermoplastic resin commonly used for injection modeling applications. ABS plastic is known for its strength and performance at medium cost.The body of this water dispenser is made of ABS plastic
-###Mechanism:
+### Mechanism:
 Most water dispenser work by having a five gallon water bottle upside down on the top of the machine.This allows gravity and vacuume  pressure to do the job of filling a glass when someone presses water spigot.It facilitates easy supply of drinking water
 ### References:
 https://youtu.be/uJ9r2lP-ARA
