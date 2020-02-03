@@ -20,3 +20,25 @@
 1. Collection unit
 1. Casing 
 # Morphological Chart
+
+
+
+## Weightage to objectives
+|Sl.no|	Objective|Weightages|
+|-----|----------|----------|
+|1|     |       |	
+|2|     |       |
+|3|	|       |
+|4|     |       |
+|5|	|       |
+# Pugh chart
+|Objectives| Concept 1| Concept 2| Concept 3| Concept 4|
+|------|-----------|----------|---------------|---------------|
+|       |           |           |              |              |
+|       |          |           |               |               |
+|       |          |           |               |               |
+|       |          |           |               |               |
+|       |          |           |               |               |  
+|+Score|  	   |           |               |               |             
+|-Score|	   |          |                |               |               
+|Total|            |           |              |              | 
