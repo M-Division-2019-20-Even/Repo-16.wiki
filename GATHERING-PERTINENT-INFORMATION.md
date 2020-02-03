@@ -51,7 +51,7 @@ https://youtu.be/adCBbO8Gc-E
 https://youtu.be/OXXKE4sN-4Y
 
 #4._Water Dispenser_
- ![]https://www.google.com/urlsa=i&source=images&cd=&ved=2ahUKEwiO6u_s8bXnAhULyzgGHchBDIYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5F8OYaEcO2Y&psig=AOvVaw1KxsKiSK0CCNt8vEh8zDKd&ust=1580836712663402
+ ![]https://www.google.com/imgres?imgurl=https%3A%2F%2Fcircuitdigest.com%2Fsites%2Fdefault%2Ffiles%2Fprojectimage_mic%2FAutomatic-Water-Dispenser-using-Arduino.jpg&imgrefurl=https%3A%2F%2Fcircuitdigest.com%2Fmicrocontroller-projects%2Farduino-automatic-water-dispenser&docid=XEK1yLnS5Bm1QM&tbnid=n4_022C-dAh-4M%3A&vet=10ahUKEwjZmLas97XnAhXCYysKHTlOAs4QMwhPKAAwAA..i&w=750&h=556&bih=722&biw=1536&q=water%20dispenser%20machine%20arduino&ved=0ahUKEwjZmLas97XnAhXCYysKHTlOAs4QMwhPKAAwAA&iact=mrc&uact=8
 ### Parts with specifications:
 3 temperature taps:-
 this water dispenser has three temperature taps which can provide us with hot water,plain water and cold water at the same time.These taps can be controlled by switches.
