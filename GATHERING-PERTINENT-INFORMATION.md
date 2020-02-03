@@ -4,11 +4,18 @@
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQkUkJ8qGSEb_2IUjqADUu6C6BJoSYZYReA3Tut14lUfzJg9bBx)   ![](https://tiimg.tistatic.com/fp/1/005/561/desktop-3-axis-automatic-glue-dispensing-uv-ab-epoxy-dispensing-machine-042.jpg)
 ### Parts with specifications
-Part Tip-Seal Series Motor:Designed for use with high viscosity.Series Volume Metering Valves:Snuf-Bak Series Dispenses beads 3 mm or greater . Series No-Drip Fluid Control Valves: Stainless steel valve fluid body and hardened seat for high viscosity, high volume applications .Coaxial Cartridge:“doughnut” tube for consistent 10:1 ratio two-component dispensing. Dispensing Valve:For mixing and dispensing two-component adhesive and sealant materials in extrude, stream and swirl patterns. Pistons:AF (Air Free) Pistons, Multi-Seal with Integral Center Bleed Plug Pistons.Brushless motor and CNC motors are used in glue dispenser.
+
+Part Tip-Seal Series Motor :- Designed for use with high viscosity.
+Series Volume Metering Valves :- Snuf-Bak Series Dispenses beads 3 mm or greater . 
+Series No-Drip Fluid Control Valves :- Stainless steel valve fluid body and hardened seat for high viscosity, high volume applications.
+Coaxial Cartridge:“doughnut” tube for consistent 10:1 ratio two-component dispensing. 
+Dispensing Valve:For mixing and dispensing two-component adhesive and sealant materials in extrude, stream and swirl patterns. 
+Pistons :- AF (Air Free) Pistons, Multi-Seal with Integral Center Bleed Plug Pistons.Brushless motor and CNC motors are used in glue dispenser.
 
 ### Mechanism
 
 Robotic dispenser operates on a robotic mechanism that controls the application location and dispense rate. This is controlled by a CNC Machine.Robotic dispensers are mounted on a robotic mechanism to control dispense rate
+
 ### References:
 https://www.youtube.com/watch?v=D91FJUf5cB8
 
