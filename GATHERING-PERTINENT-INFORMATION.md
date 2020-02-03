@@ -19,6 +19,8 @@ Robotic dispenser operates on a robotic mechanism that controls the application 
 ### References:
 https://www.youtube.com/watch?v=D91FJUf5cB8
 
+https://www.youtube.com/watch?v=5lEjM6gAdqg
+
 # 2 ._Coin o matic token dispenser_
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSganimEHuM1C3RrxcMqvuskk8-XsDycE0GCPaacHLCtwgl0J3X)   ![](https://img.youtube.com/vi/adCBbO8Gc-E/mqdefault.jpg)
 
