@@ -29,7 +29,7 @@
 ## Priortized objectives
 
 1. Automatic
-1. User friendly
+1. safety
 1. Portability
 1. Use of standard parts
 1. Cost
@@ -37,22 +37,22 @@
 ## Weightage to objectives
 |Sl.no|	Objective|Weightages|
 |-----|----------|----------|
-|1|     |       |	
-|2|     |       |
-|3|	|       |
-|4|     |       |
-|5|	|       |
+|1|Automatic    |  7    |	
+|2| Safety    |   8    |
+|3|Portability|  6     |
+|4| Use of standard parts|  4    |
+|5|Cost	|  2     |
 # Pugh chart
 |Objectives| Concept 1| Concept 2| Concept 3| Concept 4|
 |------|-----------|----------|---------------|---------------|
-|       |           |           |              |              |
-|       |          |           |               |               |
-|       |          |           |               |               |
-|       |          |           |               |               |
-|       |          |           |               |               |  
-|+Score|  	   |           |               |               |             
-|-Score|	   |          |                |               |               
-|Total|            |           |              |              | 
+|Automatic| Datum       | +        |     +          |              |
+| Safety  |   Datum     |   ++     |      +         |              |
+| Portability|  Datum |   -        |       ++       |              |
+| Use of standard parts|Datum|  +  |       0        |              |
+|Cost|Datum |      --         |       +        |  
+|+Score|  	   |    +25       |       +29      |               |             
+|-Score|	   |     -6       |        0       |               |               
+|Total|     0       |    27       |        29      |               | 
 
 ## Justification
 |Concept|Objectives|Score given|Justification|
