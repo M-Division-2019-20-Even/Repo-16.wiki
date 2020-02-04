@@ -60,7 +60,11 @@
 ## Justification
 |Concept|Objectives|Score given|Justification|
 |-------|----------|-----------|-------------|
-|Concept 1|        |           |             |
+|Concept 1|  Automatic|     |           |             |
+|         |Safety|         |           |             |
+|         |Portability|                |              |
+|         |Use of standard parts|       |             |
+|          |Cost|               |        |            |
 |Concept2| Automatic|7| It is semi-automatic|
 |           |Safety|16|
 |           |Portability|-6|It is not easy to carry|
