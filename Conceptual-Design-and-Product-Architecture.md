@@ -27,6 +27,10 @@
 ### Concept design 2
 ![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/cn45...jpeg)
 
+### Concept design 3
+
+### Concept design 4
+
 
 
 ## Priortized objectives
@@ -55,24 +59,24 @@
 |Cost|Datum |      --         |       +        |  
 |+Score|  	   |    +25       |       +29      |               |             
 |-Score|	   |     -6       |        0       |               |               
-|Total|     0       |    27       |        29      |               | 
+|Total|     0       |    19       |        29      |               | 
 
 ## Justification
 |Concept|Objectives|Score given|Justification|
 |-------|----------|-----------|-------------|
-|Concept 1|  Automatic|     |           |             |
+|Concept 1|  Automatic|     | Datum          |             |
 |         |Safety|         |           |             |
 |         |Portability|                |              |
 |         |Use of standard parts|       |             |
 |          |Cost|               |        |            |
 |Concept2| Automatic|7| It is semi-automatic|
-|           |Safety|16|
+|           |Safety|16| It is more safer to dispense than the datum|
 |           |Portability|-6|It is not easy to carry|
-|          |Use of standard parts|4|               |
+|          |Use of standard parts|4|No proper usage of standard parts compared to datum|              |
 |         |Cost|-1|It is expensive compared to datum|
 |Concept3|Automatic|7|                   |
-|        |Safety|8|
+|        |Safety|8|                      
 |        |Portability|12|Its very easy to carry and transport|
 |        |Use of standard parts|0|
 |        |Cost|2|
-## Selected design
+
