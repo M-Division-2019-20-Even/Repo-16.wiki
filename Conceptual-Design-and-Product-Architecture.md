@@ -3,9 +3,11 @@
 |-----|---------|
 |1|Identification of user ID|
 |2|Storage facility for drill bits of same and different sizes|
-|6|Collecting the drill bits from user|
-|7|Notifying after collecting the drill bits|
-|8|Locking facility after completion of the process| 
+|3|Input size of drill bits|
+|4|Dispensing of drill bits|
+|5|Collecting the drill bits from user|
+|6|Notifying after collecting the drill bits|
+|7|Locking facility after completion of the process| 
 
 # Function Tree
 ![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/Screenshot%20(90).png)
