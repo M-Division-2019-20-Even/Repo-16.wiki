@@ -24,6 +24,9 @@
 ### Concept design 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/screen.jpeg)
 
+### Concept design 2
+![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/cn45...jpeg)
+
 
 
 ## Priortized objectives
@@ -58,8 +61,14 @@
 |Concept|Objectives|Score given|Justification|
 |-------|----------|-----------|-------------|
 |Concept 1|        |           |             |
-|Concept2|         |           |             |
-|Concept3|          |           |            |
-|Concept4|           |          |            |
-
+|Concept2| Automatic|7| It is semi-automatic|
+|           |Safety|16|
+|           |Portability|-6|It is not easy to carry|
+|          |Use of standard parts|4|               |
+|         |Cost|-1|It is expensive compared to datum|
+|Concept3|Automatic|7|                   |
+|        |Safety|8|
+|        |Portability|12|Its very easy to carry and transport|
+|        |Use of standard parts|0|
+|        |Cost|2|
 ## Selected design
