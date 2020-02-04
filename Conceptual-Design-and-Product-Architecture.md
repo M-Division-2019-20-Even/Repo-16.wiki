@@ -17,7 +17,8 @@
 1. Collection unit
 1. Casing 
 # Morphological Chart
-![](![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/s.png))
+
+![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/s.png)
 
 ### Concept design 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-16/blob/master/screen.jpeg)
