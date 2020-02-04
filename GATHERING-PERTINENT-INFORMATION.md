@@ -50,7 +50,9 @@ https://youtu.be/adCBbO8Gc-E
 
 https://youtu.be/OXXKE4sN-4Y
 
-#4._Water Dispenser_
+# 4._Automatic water dispenser__
+
+![](https://cdn.instructables.com/ORIG/F7J/FRJ0/JOONQASD/F7JFRJ0JOONQASD.jpg)
  
 ### Parts with specifications:
 3 temperature taps:-
