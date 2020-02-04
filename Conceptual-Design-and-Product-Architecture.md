@@ -58,9 +58,9 @@
 | Portability|  Datum |   -        |       ++       |      -        |
 | Use of standard parts|Datum|  +  |       0        |      +        |
 |Cost|Datum |      --         |       +        |  0|
-|+Score|  	   |    +25       |       +29      |               |             
-|-Score|	   |     -6       |        0       |               |               
-|Total|     0       |    19       |        29      |               | 
+|+Score|  	   |    +25       |       +29      |       26        |             
+|-Score|	   |     -6       |        0       |        -1       |               
+|Total|     0       |    19       |        29      |       25        | 
 
 ## Justification
 |Concept|Objectives|Score given|Justification|
