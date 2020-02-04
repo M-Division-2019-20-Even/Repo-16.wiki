@@ -52,11 +52,11 @@
 # Pugh chart
 |Objectives| Concept 1| Concept 2| Concept 3| Concept 4|
 |------|-----------|----------|---------------|---------------|
-|Automatic| Datum       | +        |     +          |              |
-| Safety  |   Datum     |   ++     |      +         |              |
-| Portability|  Datum |   -        |       ++       |              |
-| Use of standard parts|Datum|  +  |       0        |              |
-|Cost|Datum |      --         |       +        |  
+|Automatic| Datum       | +        |     +          |     ++         |
+| Safety  |   Datum     |   ++     |      +         |     +         |
+| Portability|  Datum |   -        |       ++       |      -        |
+| Use of standard parts|Datum|  +  |       0        |      +        |
+|Cost|Datum |      --         |       +        |  0|
 |+Score|  	   |    +25       |       +29      |               |             
 |-Score|	   |     -6       |        0       |               |               
 |Total|     0       |    19       |        29      |               | 
@@ -74,9 +74,13 @@
 |           |Portability|-6|It is not easy to carry|
 |          |Use of standard parts|4|No proper usage of standard parts compared to datum|              |
 |         |Cost|-1|It is expensive compared to datum|
-|Concept3|Automatic|7|                   |
-|        |Safety|8|                      
+|Concept3|Automatic|7|  It is semi automatic                 |
+|        |Safety|8|  It is safe|                     
 |        |Portability|12|Its very easy to carry and transport|
-|        |Use of standard parts|0|
-|        |Cost|2|
-
+|        |Use of standard parts|0|No usage of standard parts|
+|        |Cost|2|It is of low cost|
+|Concept4|Automatic|7| It is fully automatic      |
+|        |Safety|8| It is safe comapared to datum|                     
+|        |Portability|12|Its very easy to carry and transport|
+|        |Use of standard parts|0|Usage of spring mechanism|
+|        |Cost|2|It is of moderate cost|
