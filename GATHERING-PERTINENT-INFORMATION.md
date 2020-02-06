@@ -50,20 +50,3 @@ https://youtu.be/adCBbO8Gc-E
 
 https://youtu.be/OXXKE4sN-4Y
 
-# 4._Automatic water dispenser__
-
-![](https://cdn.instructables.com/ORIG/F7J/FRJ0/JOONQASD/F7JFRJ0JOONQASD.jpg)
- 
-### Parts with specifications:
-3 temperature taps:-
-this water dispenser has three temperature taps which can provide us with hot water,plain water and cold water at the same time.These taps can be controlled by switches.
-14 liter refrigerator:-
-This water dispenser by blue star has a small 14 liter refrigerator at the bottom.You can easily put your bottles and tiffin boxes inside the fridges.It has plates to part the compartment
-ABC plastic:-
-ABC(Acrylionytril Butadiene styrene) is a thermoplastic resin commonly used for injection modeling applications. ABS plastic is known for its strength and performance at medium cost.The body of this water dispenser is made of ABS plastic
-### Mechanism:
-Most water dispenser work by having a five gallon water bottle upside down on the top of the machine.This allows gravity and vacuume  pressure to do the job of filling a glass when someone presses water spigot.It facilitates easy supply of drinking water
-### References:
-https://youtu.be/uJ9r2lP-ARA
-
-
