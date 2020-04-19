@@ -1,4 +1,4 @@
-| Name |Roll NO|
+| NAME |ROLL.NO|
 |------|-------|
 |1. Ayushi Negi|1341|
 |2. P.Geethika|1305|
